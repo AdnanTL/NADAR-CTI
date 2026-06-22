@@ -80,6 +80,4 @@ class Dashboard:
                 layout.split_column(Layout(self._build_stats(), size=5), Layout(self._build_table()))
                 live.update(layout)
                 await asyncio.sleep(0.5)
-        console.print(self._build_stats())
-        console.print(self._build_table())
         console.print(f"[bold green]\n[+] Done! {len(self.scanner.findings)} findings.[/bold green]")

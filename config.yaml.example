@@ -1,0 +1,34 @@
+# NADAR v1.0 — Configuration locale
+
+target: "TestOrg"
+domains:
+  - example.com
+
+keywords: []
+export_dir: "./exports"
+
+enabled_modules:
+  - crtsh
+  - ransomware
+  - github
+  - urlscan
+  - pastebin
+  - leakix
+  - hibp
+  - shodan
+
+api_keys:
+  hibp: "API_KEY"
+  shodan: "API_KEY"
+  github: "API_KEY"
+  urlscan: "API_KEY"
+  leakix: "API_KEY"
+
+scan:
+  timeout: 15
+  max_concurrent: 5
+  retry: 2
+
+notifications:
+  slack_webhook: ""
+
